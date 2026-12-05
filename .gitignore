@@ -1,0 +1,10 @@
+# Java build output
+*.class
+/build/
+/out/
+/Monaliza0.jar
+
+# Local IntelliJ settings
+/.idea/workspace.xml
+/.idea/tasks.xml
+/.idea/shelf/
