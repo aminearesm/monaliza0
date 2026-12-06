@@ -1,6 +1,8 @@
 # Monaliza0
 
-Monaliza0 is an image-based fingerprinting experiment. It uses one picture to choose pixels in another, then hashes the code, the coordinates it visited, and the exact RGB values of the sampled pixels with SHA-256. Codes `1` and `4` both pick green with the bundled images and produce different fingerprints in v2. Fingerprints from v1 change because v1 hashed only the sampled colors. Edits outside the sampled pixels can go undetected.
+Monaliza0 is a Java experiment that uses the Mona Lisa to map pixel coordinates and generate SHA-256 fingerprints. It reads a pixel from the first image to choose a pixel in the second, then uses Java’s SHA-256 to hash the input code, the coordinates visited, and the exact RGB values sampled.
+
+With the bundled images, codes `1` and `4` both land on a green pixel and produce different fingerprints in v2 because the code and route are included. Edits outside the sampled pixels can go undetected.
 
 ## Quick start from source
 
@@ -55,3 +57,7 @@ jar --create --file Monaliza0.jar --main-class Monaliza0 -C build .
 ```
 
 On Windows, double-click `Start-Monaliza0.bat` after building the JAR. On any platform, run `java -jar Monaliza0.jar --interactive` from the project folder. If you package the JAR for someone else, include the `examples` folder at the same level as the JAR and include the batch launcher for Windows users.
+
+## Image credit
+
+[`examples/mona-lisa.png`](examples/mona-lisa.png) is a PNG conversion of the C2RMF reproduction of Leonardo da Vinci’s *Mona Lisa*. [Wikimedia Commons marks this reproduction as public domain](https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg).
