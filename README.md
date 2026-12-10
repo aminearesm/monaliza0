@@ -4,6 +4,8 @@ Monaliza0 is a Java experiment that uses the Mona Lisa to map pixel coordinates 
 
 With the bundled images, codes `1` and `4` both land on a green pixel and produce different fingerprints in v2 because the code and route are included. Edits outside the sampled pixels can go undetected.
 
+[Read the beginner walkthrough](docs/monaliza0-v2.1-guide.md) for a step-by-step `1234` example, a preview of v2.1’s seeded mode, and a Java integration snippet.
+
 ## Quick start from source
 
 Install JDK 17 or later and open a terminal in the `Monaliza0` folder. Run the Mona Lisa demo with:
